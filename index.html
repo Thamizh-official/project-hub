@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tamil's Project Hub | Master Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Glow FX -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="bg-glow bg-glow-3"></div>
+
+  <div class="container">
+    <!-- Header Section -->
+    <header class="hub-header">
+      <div class="badge-pill">
+        <span class="pulse-dot"></span>
+        <span>23 Verified Active Projects</span>
+      </div>
+      <h1 class="hub-title">Master Project <span class="gradient-text">Command Center</span></h1>
+      <p class="hub-subtitle">Quick launch, monitor, and explore all AI, ML, Web, and Full-Stack platforms built in your workspace.</p>
+      
+      <!-- Search & Filters -->
+      <div class="filter-bar">
+        <div class="search-box">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" id="searchInput" placeholder="Search project name, technology, or tag...">
+        </div>
+        <div class="category-tabs" id="categoryTabs">
+          <button class="tab-btn active" data-filter="all">All (20)</button>
+          <button class="tab-btn" data-filter="ai-ml">AI / ML / Python</button>
+          <button class="tab-btn" data-filter="fullstack">Full-Stack / Vite</button>
+          <button class="tab-btn" data-filter="security">Security & Verification</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Projects Grid -->
+    <main class="projects-grid" id="projectsGrid">
+      <!-- Dynamic Javascript injected cards -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="hub-footer">
+      <p>© 2026 Tamil's Project Suite • All Desktop Shortcuts & Environments Fixed and Ready</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
